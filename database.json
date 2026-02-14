@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "_id": "mlb48luj4r6d206wyn6",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "$2b$10$eI3qOcZVdLjglplWw9eCI.U2zlhysS14sxVTz/lgC3WiRzinNT4CC",
+      "businessName": "Test Business",
+      "businessType": "service",
+      "phone": "1234567890",
+      "address": "Test Address"
+    },
+    {
+      "_id": "mlb48lvyrmxhnjbxwj",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "$2b$10$Oj3Q4Kcz4orcQHq2TKHrduKfGzYjFh/GO8fgOZw//CsnvST3/mFeu",
+      "businessName": "Test Business",
+      "businessType": "service",
+      "phone": "1234567890",
+      "address": "Test Address"
+    },
+    {
+      "_id": "mlfeziy848313ejleok",
+      "name": "Asim",
+      "email": "asimrana@gmail.com",
+      "password": "$2b$10$OhAfOow9OdWCzqFq44S/Fejx1Hjj42.JyHKrdsXo2rZzxngVb846m",
+      "businessName": "Local store",
+      "businessType": "retail",
+      "phone": "03023591968",
+      "address": "17 Elwood pl apt #204, Newark United States",
+      "createdAt": "2026-02-09T16:56:43.952Z"
+    }
+  ],
+  "products": [
+    {
+      "_id": "mlff0wgdn7e1g9aq7l",
+      "userId": "mlfeziy848313ejleok",
+      "name": "Bnaspati chawal",
+      "description": "",
+      "category": "Rice",
+      "stock": 40,
+      "minStock": 3,
+      "buyingPrice": 250,
+      "sellingPrice": 270,
+      "createdAt": "2026-02-09T16:57:48.109Z"
+    }
+  ],
+  "sales": [],
+  "services": [],
+  "appointments": [],
+  "expenses": [
+    {
+      "_id": "mlfg4nwspyvo9o33yaj",
+      "userId": "mlfeziy848313ejleok",
+      "description": "rent",
+      "amount": 20000,
+      "category": "یوٹیلیٹی بلز / Utility Bills",
+      "date": "2026-02-09",
+      "receipt": "/uploads/1770658123263-WhatsApp Image 2026-01-20 at 7.48.32 AM.jpeg",
+      "createdAt": "2026-02-09T17:28:43.276Z",
+      "updatedAt": "2026-02-09T17:30:56.842Z"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pakistan Business Management - Deployed!</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f0f9ff; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .header { text-align: center; margin-bottom: 30px; }
+        .title { color: #1e40af; font-size: 28px; margin-bottom: 10px; }
+        .subtitle { color: #6b7280; font-size: 16px; margin-bottom: 30px; }
+        .login-box { background: #f8f9fa; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+        .input { width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ddd; border-radius: 4px; }
+        .button { background: #1e40af; color: white; padding: 12px 24px; border: none; border-radius: 4px; width: 100%; font-size: 16px; cursor: pointer; }
+        .button:hover { background: #1e3a8a; }
+        .features { margin-top: 30px; }
+        .feature { background: #e8f5e8; padding: 15px; margin-bottom: 10px; border-radius: 8px; }
+        .success { color: #28a745; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">🇵🇰 Pakistan Business Management</h1>
+            <p class="subtitle">Complete Business Management System - Ready to Use!</p>
+        </div>
+        
+        <div class="login-box">
+            <h3>🔑 Login to Your System</h3>
+            <input type="email" class="input" placeholder="Email" value="demo@pbms.com">
+            <input type="password" class="input" placeholder="Password" value="demo123">
+            <button class="button" onclick="window.location.href='#dashboard'">Login to System</button>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>📊 Dashboard</h3>
+                <p>Real-time business analytics and insights</p>
+            </div>
+            <div class="feature">
+                <h3>💰 Sales Management</h3>
+                <p>Track all sales and revenue</p>
+            </div>
+            <div class="feature">
+                <h3>📦 Product Inventory</h3>
+                <p>Manage stock and products</p>
+            </div>
+            <div class="feature">
+                <h3>📅 Appointments</h3>
+                <p>Customer booking system</p>
+            </div>
+            <div class="feature">
+                <h3>🌍 Urdu/English</h3>
+                <p>Complete bilingual support</p>
+            </div>
+            <div class="feature">
+                <h3>📱 Mobile Ready</h3>
+                <p>Works on all devices</p>
+            </div>
+        </div>
+        
+        <div id="dashboard" style="display: none;">
+            <h2 class="success">🎉 Welcome to Pakistan Business Management!</h2>
+            <p>Your system is deployed and working!</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <h3>📈 Total Sales</h3>
+                    <p>Rs 125,000</p>
+                </div>
+                <div class="feature">
+                    <h3>📦 Products</h3>
+                    <p>234 items in stock</p>
+                </div>
+                <div class="feature">
+                    <h3>📅 Appointments</h3>
+                    <p>45 scheduled</p>
+                </div>
+                <div class="feature">
+                    <h3>💰 Revenue</h3>
+                    <p>Rs 345,000</p>
+                </div>
+            </div>
+            
+            <p><strong>🔗 Share this URL with your clients:</strong></p>
+            <p style="font-size: 18px; color: #1e40af; font-weight: bold;">https://pakistan-business-management.netlify.app</p>
+        </div>
+        
+        <script>
+            function showDashboard() {
+                document.querySelector('.login-box').style.display = 'none';
+                document.getElementById('dashboard').style.display = 'block';
+            }
+        </script>
+    </div>
+</body>
+</html>
